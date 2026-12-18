@@ -6,6 +6,8 @@
 
 [Author manuscript](https://gem-dot.github.io/assets/iscoa-manuscript.pdf) · [Poster PDF](https://gem-dot.github.io/assets/iscoa-poster.pdf) · [Conference](https://www.ic-iscoa.com/) · [Figures](https://gem-dot.github.io/iscoa.html) · [BibTeX](citation.bib)
 
+[Exoskeleton simulation and controller evaluation](https://github.com/gem-dot/Bilateral-Exoskeleton-Control) · Coordinating tracking and interaction
+
 ## How often does the controller need a new decision?
 
 An event trigger refreshed the learned correction on **13,450 of 252,000** opportunities. The nominal and affine terms stayed current throughout the simulation.
